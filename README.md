@@ -45,11 +45,11 @@ Currently leading AI and Digital Twin development at MetaMax, with research span
 
 # Research Highlights
 
-- PhD in Engineering & Information Technology — UTS Sydney
+- PhD in Applied AI — UTS Sydney
 - IEEE Senior Member
 - Recognized in Stanford/Elsevier Top 2% Scientist rankings
-- 70+ peer-reviewed publications
-- 2500+ citations
+- 80+ peer-reviewed publications
+- 3000+ citations
 - Former collaboration contributor with NASA research initiatives
 - Experience across healthcare AI, industrial AI, IoT, and digital twins
 

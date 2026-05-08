@@ -34,7 +34,7 @@ Digital Twins • Physics-Informed AI • Agentic AI • Edge Intelligence
 
 ---
 <div align="center">
-
+</div>
 
 
 # About
@@ -118,4 +118,4 @@ IoT / Edge AI        ███████████████
 
 ### Building trustworthy AI systems for cyber-physical intelligence.
 
-</div>
+

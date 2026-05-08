@@ -1,10 +1,11 @@
 <div align="center">
 
-# Mohammad (Behdad) Jamshidi, PhD, SMIEEE
+# Hi, I'm Behdad 👋
 
 ### AI Researcher • Digital Twin Architect • CTO @ MetaMax
 
 Digital Twins • Physics-Informed AI • Agentic AI • Edge Intelligence
+### AI Researcher • Digital Twin Architect • CTO @ MetaMax
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en">

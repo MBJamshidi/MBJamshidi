@@ -8,7 +8,7 @@ Digital Twins • Physics-Informed AI • Federated Learning • Edge Intelligen
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-2000%2B%20Citations-4285F4?style=flat-square&logo=google-scholar&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Google%20Scholar-3000%2B%20Citations-4285F4?style=flat-square&logo=google-scholar&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/">
     <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>

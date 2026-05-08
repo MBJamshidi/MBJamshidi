@@ -32,10 +32,9 @@ Digital Twins • Physics-Informed AI • Agentic AI • Edge Intelligence
   </a>
 </p>
 
----
-<div align="center">
 </div>
 
+---
 
 # About
 
@@ -84,38 +83,3 @@ Physics-Informed AI  ██████████████████
 Federated Learning   ████████████████
 Computer Vision      ███████████████
 IoT / Edge AI        ███████████████
-```
-
----
-
-# Current Research Directions
-
-- Human-Informed Neural Networks (HINNs)
-- PINNs for Energy & Power Systems
-- AI-driven Medical Digital Twins
-- Real-Time Physics-Aware Intelligence
-- Federated Healthcare AI
-- Edge Intelligence for Smart Infrastructure
-
----
-
-# Connect
-
-- LinkedIn:  
-  https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/
-
-- Google Scholar:  
-  https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en
-
-- Hugging Face:  
-  https://huggingface.co/MBJamshidi
-
-- ResearchGate:  
-  https://www.researchgate.net/profile/Mohammad-Behdad-Jamshidi
-
----
-
-
-### Building trustworthy AI systems for cyber-physical intelligence.
-
-

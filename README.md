@@ -2,7 +2,7 @@
 
 # Hi, I'm Behdad 👋
 
-### AI Researcher • Digital Twin Architect • CTO @ MetaMax
+### AI Researcher • Digital Twin Architect 
 Digital Twins • Physics-Informed AI • Agentic AI • Edge Intelligence
 
 

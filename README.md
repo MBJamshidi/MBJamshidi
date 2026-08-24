@@ -54,6 +54,7 @@ Currently leading AI and Digital Twin development at MetaMax, with research span
 # Research Highlights
 
 - PhD in Applied AI — UTS Sydney
+- Postdoctoral in Multimodal Signal Processing- Murdoch University
 - IEEE Senior Member
 - Recognized in Stanford/Elsevier Top 2% Scientist rankings
 - 80+ peer-reviewed publications

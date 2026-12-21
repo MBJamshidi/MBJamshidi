@@ -212,7 +212,7 @@ At the micro scale, the twin steers a swarm of magnetic micro-robots through a l
 
 ## Open source and datasets
 
-<img align="right" width="48%" src="./assets/twin-building.svg" alt="Smart building twin: sensors feed energy use, occupancy and HVAC load into the twin." />
+<p align="center"><img width="62%" src="./assets/twin-building.svg" alt="Smart building twin: sensors feed energy use, occupancy and HVAC load into the twin." /></p>
 
 **Buildings that run themselves.** My open [building agents demo](https://github.com/MBJamshidi/Building-Agents-Demo) shows three working agents that monitor and operate a building, and my [smart-home monitoring dataset](https://github.com/MBJamshidi/HomeMonitoringSystemDataSet) gives researchers real sensor data to start from. Together they sketch a building twin that tracks energy, occupancy and HVAC load, and acts on them.
 

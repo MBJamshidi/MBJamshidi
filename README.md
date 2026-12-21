@@ -52,7 +52,10 @@ Every twin I lead follows one loop. Sensors stream the state of the real asset, 
 
 **The loop on a real structure.** Picture a suspension bridge. Strain gauges on the towers and at mid-span stream readings as traffic crosses, and a twin built on beam physics turns them into deflection and fatigue estimates the instruments cannot see directly. When the twin and the sensors start to disagree, that gap is the early warning. The optimiser then weighs inspection, load limits and repair timing, and each decision feeds back into the model.
 
-> **Reference.** O. Khalaj, M. (Behdad) Jamshidi, P. Hassas, B. Mašek, C. Štadler and J. Svoboda, "Digital Twinning of a Magnetic Forging Holder to Enhance Productivity for Industry 4.0 and Metaverse," *Processes*, vol. 11, no. 6, p. 1703, 2023. [doi:10.3390/pr11061703](https://doi.org/10.3390/pr11061703)
+> **Digital twin papers on structures and materials**
+>
+> - *Digital Twinning of a Magnetic Forging Holder to Enhance Productivity for Industry 4.0 and Metaverse.* *Processes* 11(6), 1703, 2023. [doi:10.3390/pr11061703](https://doi.org/10.3390/pr11061703)
+> - *Metaverse and AI Digital Twinning of 42SiCr Steel Alloys.* *Mathematics* 11(1), 4, 2023. [doi:10.3390/math11010004](https://doi.org/10.3390/math11010004)
 
 The same pattern carries from steel to cells. Only the physics and the sensors change.
 
@@ -96,6 +99,13 @@ My recent research builds **physics-informed digital twins for biology and medic
 
 An organ twin such as this kidney couples filtration physics with patient measurements, so clinicians can ask how function changes with blood pressure, drugs or disease before they act. The physics fills the gaps where data is scarce, and human-informed learning lets clinical judgement guide the model without overriding the evidence.
 
+> **Digital twin papers in medicine**
+>
+> - *Quantifying Macromolecular Transport and Retention Kinetics of Folate-Targeted Polymers in Breast Cancer: A Physics-Informed Differentiable Digital Twin Approach.* *ACS Omega* 11(49), 77389–77411, 2026. [doi:10.1021/acsomega.6c08392](https://doi.org/10.1021/acsomega.6c08392)
+> - *Metaverse and Healthcare: Machine Learning-Enabled Digital Twins of Cancer.* *Bioengineering* 10(4), 455, 2023. [doi:10.3390/bioengineering10040455](https://doi.org/10.3390/bioengineering10040455)
+> - *Metaverse and Medical Diagnosis: A Blockchain-Based Digital Twinning Approach Based on MobileNetV2 Algorithm for Cervical Vertebral Maturation.* *Diagnostics* 13(8), 1485, 2023. [doi:10.3390/diagnostics13081485](https://doi.org/10.3390/diagnostics13081485)
+> - *Cancer Digital Twins in Metaverse.* *20th International Conference on Mechatronics – Mechatronika (ME)*, IEEE, 2022. [doi:10.1109/ME54704.2022.9983328](https://doi.org/10.1109/ME54704.2022.9983328)
+
 <br clear="left"/>
 
 <div align="center">
@@ -108,7 +118,10 @@ An organ twin such as this kidney couples filtration physics with patient measur
 
 The twin respects the power balance and frequency dynamics of the grid, forecasts solar and demand, and flags a transformer running hot before it ages. My earlier work on power cable and transmission line PINNs is the physics layer underneath.
 
-> **Reference.** M. (Behdad) Jamshidi, "A Physics-Informed Neural Network Framework for Lossy Telegrapher Equations with a Formulated Multi-Physics Environmental Extension," *Computation*, vol. 14, no. 9, p. 208, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208) · Code: [TwinLinePINN](https://github.com/MBJamshidi/TwinLinePINN)
+> **Papers behind this twin**
+>
+> - *A Physics-Informed Neural Network Framework for Lossy Telegrapher Equations with a Formulated Multi-Physics Environmental Extension.* *Computation* 14(9), 208, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208) · Code: [TwinLinePINN](https://github.com/MBJamshidi/TwinLinePINN)
+> - *An intelligent digital twinning approach for complex circuits.* *Applied Soft Computing* 154, 111327, 2024. [doi:10.1016/j.asoc.2024.111327](https://doi.org/10.1016/j.asoc.2024.111327)
 
 
 
@@ -153,6 +166,16 @@ Reviewer for *Philosophical Transactions A* of the Royal Society since 2022, and
 
 My open microscopy dataset of 2,033 images across 33 bacteria species supports this line of work. The full list is on [Google Scholar](https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-5312-6497).
 
+> **Digital twin papers in biology and bio-nano systems**
+>
+> - *Edge IoBNT Networks for Bioprocess Digital Twins: A Physics-Informed ML Approach.* *IEEE Wireless Communications and Networking Conference (WCNC)*, 2026. [doi:10.1109/WCNC65185.2026.11555239](https://doi.org/10.1109/WCNC65185.2026.11555239)
+> - *Physics-Informed Neural Networks for Bio-Nano Digital Twins: A Multimodel Framework With IoBNT Integration.* *IEEE Internet of Things Journal* 12(24), 53868–53884, 2025. [doi:10.1109/JIOT.2025.3621421](https://doi.org/10.1109/JIOT.2025.3621421)
+> - *Revolutionizing biological digital twins: Integrating internet of bio-nano things, convolutional neural networks, and federated learning.* *Computers in Biology and Medicine* 189, 109970, 2025. [doi:10.1016/j.compbiomed.2025.109970](https://doi.org/10.1016/j.compbiomed.2025.109970)
+> - *Integrating IoBNT and AI-Enabled Digital Twins in E-Health and Biotechnology.* *IEEE Globecom Workshops*, 1286–1291, 2025. [doi:10.1109/GCWKSHPS68340.2025.11590963](https://doi.org/10.1109/GCWKSHPS68340.2025.11590963)
+> - *Federated and Physics-Informed AI Models for Real-Time Bio-Nano Digital Twins Using IoBNT.* PhD thesis, University of Technology Sydney, 2025.
+> - *CNN-FL for Biotechnology Industry Empowered by Internet-of-BioNano Things and Digital Twins.* *IEEE Internet of Things Magazine* 7(5), 54–63, 2024. [doi:10.1109/IOTM.001.2400081](https://doi.org/10.1109/IOTM.001.2400081)
+> - *Metaverse and microorganism digital twins: A deep transfer learning approach.* *Applied Soft Computing* 147, 110798, 2023. [doi:10.1016/j.asoc.2023.110798](https://doi.org/10.1016/j.asoc.2023.110798)
+
 ## Engineering standards
 
 <img src="./assets/standards.svg" alt="Physics-consistent, data-validated, expert-guided, peer-reviewed, edge-ready." width="100%" />
@@ -163,6 +186,12 @@ My open microscopy dataset of 2,033 images across 33 bacteria species supports t
 
 An electric vehicle twin applies the same ideas while the car is driving. It estimates state of charge, cell temperature and remaining useful life from live signals, runs at the edge inside the vehicle, and stays consistent with battery physics.
 
+> **Digital twin papers on electric drives and vehicles**
+>
+> - *Digital Twin Model of Electric Drives Empowered by EKF.* *Sensors* 23(4), 2006, 2023. [doi:10.3390/s23042006](https://doi.org/10.3390/s23042006)
+> - *A Digital Twinning Approach for the Internet of Unmanned Electric Vehicles (IoUEVs) in the Metaverse.* *Electronics* 12(9), 2016, 2023. [doi:10.3390/electronics12092016](https://doi.org/10.3390/electronics12092016)
+> - *EKF Digital Twinning of Induction Motor Drives for the Metaverse.* *20th International Conference on Mechatronics – Mechatronika (ME)*, IEEE, 2022. [doi:10.1109/ME54704.2022.9983341](https://doi.org/10.1109/ME54704.2022.9983341)
+
 <br clear="left"/>
 
 <img align="right" width="48%" src="./assets/twin-robotics.svg" alt="Robotics digital twin: an industrial robot arm, a humanoid robot and magnetic micro-robots in a lab-on-chip, with live joint torque, gait balance and micro-swarm tracking." />
@@ -170,6 +199,10 @@ An electric vehicle twin applies the same ideas while the car is driving. It est
 **Machines that move, at every scale.** The same loop runs robots from the factory floor down to the micro scale. For an industrial arm, the twin solves the arm's rigid-body dynamics to predict joint torque and spot wear before it becomes a fault. For a humanoid, it tracks balance as the robot walks and reaches.
 
 At the micro scale, the twin steers a swarm of magnetic micro-robots through a lab-on-chip, close to the bio-nano world of my capsule and IoBNT research. Physics keeps each twin honest about what the machine can really do.
+
+> **Digital twin paper in robotics**
+>
+> - *Digital Twin of a Magnetic Medical Microrobot with Stochastic Model Predictive Controller Boosted by Machine Learning in Cyber-Physical Healthcare Systems.* *Information* 13(7), 321, 2022. [doi:10.3390/info13070321](https://doi.org/10.3390/info13070321)
 
 <br clear="right"/>
 

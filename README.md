@@ -165,6 +165,14 @@ An electric vehicle twin applies the same ideas while the car is driving. It est
 
 <br clear="left"/>
 
+<img align="right" width="48%" src="./assets/twin-robotics.svg" alt="Robotics digital twin: an industrial robot arm, a humanoid robot and magnetic micro-robots in a lab-on-chip, with live joint torque, gait balance and micro-swarm tracking." />
+
+**Machines that move, at every scale.** The same loop runs robots from the factory floor down to the micro scale. For an industrial arm, the twin solves the arm's rigid-body dynamics to predict joint torque and spot wear before it becomes a fault. For a humanoid, it tracks balance as the robot walks and reaches.
+
+At the micro scale, the twin steers a swarm of magnetic micro-robots through a lab-on-chip, close to the bio-nano world of my capsule and IoBNT research. Physics keeps each twin honest about what the machine can really do.
+
+<br clear="right"/>
+
 ## Open source and datasets
 
 <img align="right" width="48%" src="./assets/twin-building.svg" alt="Smart building twin: sensors feed energy use, occupancy and HVAC load into the twin." />

@@ -78,23 +78,43 @@ Because the whole model is differentiable, the same training solves both forward
 
 <br clear="left"/>
 
+<img align="right" width="48%" src="./assets/twin-psyche.svg" alt="Psychological digital twin: voice, heart rhythm and self-report feed mood, arousal and stress readings into a human-informed twin of mental state." />
+
+**When the system is a person.** A psychological digital twin follows mood, arousal and stress over time from voice, heart rhythm and self-report, and treats a clinician's judgement as one more trusted signal, which is exactly what human-informed neural networks are built for.
+
+My open [speech emotion support](https://github.com/MBJamshidi/speech-emotion-support) tool pairs the Kessler K10 distress scale with voice recording for future vocal biomarker work. Twins like this support screening and earlier conversations about wellbeing. They do not diagnose.
+
+<br clear="right"/>
+
 ## Twins for medicine and biology
 
-<img align="right" width="48%" src="./assets/twin-kidney.svg" alt="Kidney twin: sensors on the renal artery and cortex feed filtration rate, blood flow and clearance readings into the twin." />
+<img align="left" width="48%" src="./assets/twin-kidney.svg" alt="Kidney twin: sensors on the renal artery and cortex feed filtration rate, blood flow and clearance readings into the twin." />
 
 My recent research builds **physics-informed digital twins for biology and medicine**, from bio-nano sensor networks inside the body to the transport of targeted polymers in breast tumours.
 
 An organ twin such as this kidney couples filtration physics with patient measurements, so clinicians can ask how function changes with blood pressure, drugs or disease before they act. The physics fills the gaps where data is scarce, and human-informed learning lets clinical judgement guide the model without overriding the evidence.
 
-<br clear="right"/>
+<br clear="left"/>
 
-<img align="left" width="48%" src="./assets/twin-lungs.svg" alt="Lung twin: airway sensors feed tidal volume, airway pressure and gas exchange readings into the twin." />
+<div align="center">
+
+<img width="100%" src="./assets/twin-vpp.svg" alt="Virtual power plant digital twin: solar arrays, a power transformer, battery storage, a wind turbine and homes coordinated as a smart grid, with live PV generation, battery state of charge and transformer loading." />
+
+</div>
+
+**From organs to the grid.** The same physics-informed thinking runs a virtual power plant. Rooftop and utility solar, battery storage, wind and the substation transformer are modelled as one twin, so the operator sees generation, storage and transformer loading together and can dispatch them like a single plant.
+
+The twin respects the power balance and frequency dynamics of the grid, forecasts solar and demand, and flags a transformer running hot before it ages. My earlier work on power cable and transmission line PINNs is the physics layer underneath.
+
+
+
+<img align="right" width="48%" src="./assets/twin-lungs.svg" alt="Lung twin: airway sensors feed tidal volume, airway pressure and gas exchange readings into the twin." />
 
 **Breathing as a dynamic system.** A respiratory twin links pressure, volume and flow through the mechanics of the airways and lung tissue. Ventilator settings and treatment options can be explored on the twin first, and every new breath recorded at the bedside sharpens it.
 
 These twins rely on the same three-part learning shown above: measured signals, the governing physics and expert guidance, trained together.
 
-<br clear="left"/>
+<br clear="right"/>
 
 ## Recognition
 

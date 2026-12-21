@@ -106,6 +106,8 @@ An organ twin such as this kidney couples filtration physics with patient measur
 
 The twin respects the power balance and frequency dynamics of the grid, forecasts solar and demand, and flags a transformer running hot before it ages. My earlier work on power cable and transmission line PINNs is the physics layer underneath.
 
+> **Reference.** M. (Behdad) Jamshidi, "A Physics-Informed Neural Network Framework for Lossy Telegrapher Equations with a Formulated Multi-Physics Environmental Extension," *Computation*, vol. 14, no. 9, p. 208, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208) · Code: [TwinLinePINN](https://github.com/MBJamshidi/TwinLinePINN)
+
 
 
 <img align="right" width="48%" src="./assets/twin-lungs.svg" alt="Lung twin: airway sensors feed tidal volume, airway pressure and gas exchange readings into the twin." />

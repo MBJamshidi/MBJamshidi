@@ -44,11 +44,11 @@ In Europe I worked as an R&amp;D engineer at the Research and Innovation Centre 
 
 ## How I build digital twins
 
-<img src="./assets/twin-loop.svg" alt="How a digital twin works: sense the asset, model it with physics, data and expert knowledge, optimise, act, and feed the result back into the twin." width="100%" />
+<img width="100%" src="./assets/twin-loop.svg" alt="The digital twin loop: sensors sense the asset, a physics-informed neural network models it, controllers optimise under physics constraints, and actuators and monitors act, with live data flowing between each step." width="100%" />
 
 Every twin I lead follows one loop. Sensors stream the state of the real asset, a model that respects physics and expert knowledge turns that stream into understanding, an optimiser finds the best next move, and the outcome flows back so the twin keeps improving.
 
-<img align="left" width="48%" src="./assets/twin-bridge.svg" alt="Bridge twin: sensors on the towers and mid-span stream strain, deflection and fatigue readings into the twin." />
+<p align="center"><img width="67%" src="./assets/twin-bridge.svg" alt="Bridge twin: sensors on the towers and mid-span stream strain, deflection and fatigue readings into the twin." /></p>
 
 **The loop on a real structure.** Picture a suspension bridge. Strain gauges on the towers and at mid-span stream readings as traffic crosses, and a twin built on beam physics turns them into deflection and fatigue estimates the instruments cannot see directly. When the twin and the sensors start to disagree, that gap is the early warning. The optimiser then weighs inspection, load limits and repair timing, and each decision feeds back into the model.
 
@@ -71,7 +71,7 @@ My models learn from three sources at once, and are trained to satisfy all three
 \;+\; \mu\, \underbrace{\mathcal{L}_{\text{expert}}(\theta)}_{\text{human guidance}}
 ```
 
-<img align="left" width="46%" src="./assets/pinn.svg" alt="A physics-informed neural network (PINN) with human-informed learning: inputs x and t flow to u, which is scored against data, physics and expert losses that are minimised together." />
+<p align="center"><img width="92%" src="./assets/pinn.svg" alt="A physics-informed neural network (PINN) with human-informed learning: inputs x and t flow to u, which is scored against data, physics and expert losses that are minimised together." /></p>
 
 **Data** keeps the twin honest to what the sensors actually measure.
 
@@ -184,7 +184,7 @@ My open microscopy dataset of 2,033 images across 33 bacteria species supports t
 
 <img src="./assets/standards.svg" alt="Physics-consistent, data-validated, expert-guided, peer-reviewed, edge-ready." width="100%" />
 
-<img align="left" width="48%" src="./assets/twin-ev.svg" alt="Electric vehicle twin: battery and wheel sensors feed state of charge, cell temperature and remaining useful life into the twin." />
+<p align="center"><img width="96%" src="./assets/twin-ev.svg" alt="Electric vehicle twin: battery and wheel sensors feed state of charge, cell temperature and remaining useful life into the twin." /></p>
 
 **Prognostics you can trust on the road.** My path into twins began with prognostics: between 2017 and 2021 I analysed IGBTs, Li-ion batteries and electrolytic capacitors from aerospace programmes of NASA's Prognostics Center of Excellence, and modelled Li-ion behaviour with adaptive neuro-fuzzy systems.
 
@@ -198,7 +198,7 @@ An electric vehicle twin applies the same ideas while the car is driving. It est
 
 <br clear="left"/>
 
-<img align="right" width="48%" src="./assets/twin-robotics.svg" alt="Robotics digital twin: an industrial robot arm, a humanoid robot and magnetic micro-robots in a lab-on-chip, with live joint torque, gait balance and micro-swarm tracking." />
+<p align="center"><img width="96%" src="./assets/twin-robotics.svg" alt="Robotics digital twin: an industrial robot arm, a humanoid robot and magnetic micro-robots in a lab-on-chip, with live joint torque, gait balance and micro-swarm tracking." /></p>
 
 **Machines that move, at every scale.** The same loop runs robots from the factory floor down to the micro scale. For an industrial arm, the twin solves the arm's rigid-body dynamics to predict joint torque and spot wear before it becomes a fault. For a humanoid, it tracks balance as the robot walks and reaches.
 

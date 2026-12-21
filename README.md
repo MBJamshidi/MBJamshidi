@@ -52,6 +52,8 @@ Every twin I lead follows one loop. Sensors stream the state of the real asset, 
 
 **The loop on a real structure.** Picture a suspension bridge. Strain gauges on the towers and at mid-span stream readings as traffic crosses, and a twin built on beam physics turns them into deflection and fatigue estimates the instruments cannot see directly. When the twin and the sensors start to disagree, that gap is the early warning. The optimiser then weighs inspection, load limits and repair timing, and each decision feeds back into the model.
 
+> **Reference.** O. Khalaj, M. (Behdad) Jamshidi, P. Hassas, B. Mašek, C. Štadler and J. Svoboda, "Digital Twinning of a Magnetic Forging Holder to Enhance Productivity for Industry 4.0 and Metaverse," *Processes*, vol. 11, no. 6, p. 1703, 2023. [doi:10.3390/pr11061703](https://doi.org/10.3390/pr11061703)
+
 The same pattern carries from steel to cells. Only the physics and the sensors change.
 
 <br clear="left"/>
@@ -146,7 +148,6 @@ Reviewer for *Philosophical Transactions A* of the Royal Society since 2022, and
 3. **A physics-informed neural network framework for lossy telegrapher equations with a formulated multi-physics environmental extension.** *Computation*, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208)
 4. **Physics-informed neural networks for bio-nano digital twins: a multimodel framework with IoBNT integration.** *IEEE Internet of Things Journal*, 2025. [doi:10.1109/JIOT.2025.3621421](https://doi.org/10.1109/JIOT.2025.3621421)
 5. **Revolutionizing biological digital twins: integrating internet of bio-nano things, convolutional neural networks, and federated learning.** *Computers in Biology and Medicine*, 2025. [doi:10.1016/j.compbiomed.2025.109970](https://doi.org/10.1016/j.compbiomed.2025.109970)
-6. **Digital twinning of a magnetic forging holder to enhance productivity for Industry 4.0 and metaverse.** *Processes*, 2023. [doi:10.3390/pr11061703](https://doi.org/10.3390/pr11061703)
 
 <br clear="right"/>
 

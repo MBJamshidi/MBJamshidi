@@ -1,18 +1,22 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Behdad Jamshidi, Digital Twin Tech Lead. A physical asset streams sensor data into a 3D physics-informed digital twin, where an optimiser finds the optimum." width="100%" />
+<img src="./assets/banner.svg" alt="Mohammad (Behdad) Jamshidi, Digital Twin Tech Lead: digital twins, differentiable digital twins and physics-informed neural networks (PINNs). A physical asset streams sensor data into a 3D physics-informed digital twin, where an optimiser finds the optimum." width="100%" />
 
 <br/>
 
-<a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
-<a href="https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://ieeexplore.ieee.org/author/37086283173"><img src="https://img.shields.io/badge/IEEE%20Xplore-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
-<a href="https://orcid.org/0000-0002-5312-6497"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-<a href="https://huggingface.co/MBJamshidi"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+<a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en" title="Mohammad (Behdad) Jamshidi on Google Scholar"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+<a href="https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/" title="Mohammad (Behdad) Jamshidi on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ieeexplore.ieee.org/author/37086283173" title="Mohammad (Behdad) Jamshidi on IEEE Xplore"><img src="https://img.shields.io/badge/IEEE%20Xplore-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
+<a href="https://orcid.org/0000-0002-5312-6497" title="Mohammad (Behdad) Jamshidi on ORCID"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+<a href="https://huggingface.co/MBJamshidi" title="Mohammad (Behdad) Jamshidi on Hugging Face"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 
 <br/>
+
+### Mohammad (Behdad) Jamshidi
 
 **I build digital twins that think: live models of real systems that combine physics, data and human expertise, and turn them into better decisions.**
+
+<sub>Digital twins · Differentiable digital twins · Physics AI · Physics-informed neural networks (PINNs) · Human-informed neural networks (HINNs) · Inverse problems</sub>
 
 </div>
 
@@ -21,9 +25,9 @@
 
 ## About
 
-<img align="right" width="38%" src="./assets/timeline.svg" alt="Career timeline from electrical and mechatronics engineering to digital twin leadership." />
+<img align="right" width="38%" src="./assets/timeline.svg" alt="Career timeline of Mohammad (Behdad) Jamshidi, from electrical and mechatronics engineering to digital twin leadership." />
 
-I am an AI scientist and digital twin technologist, recognised by Stanford University among the top 2% of scientists worldwide and an IEEE Senior Member. My work brings together artificial intelligence, computer vision and signal processing to build twins that stay faithful to the physics of the systems they mirror.
+I am **Mohammad (Behdad) Jamshidi**, an AI scientist and digital twin technologist, recognised by Stanford University among the top 2% of scientists worldwide and an IEEE Senior Member. My work brings together artificial intelligence, computer vision and signal processing to build twins that stay faithful to the physics of the systems they mirror.
 
 I hold a PhD in Engineering and IT from the University of Technology Sydney. My path runs from electrical and mechatronics engineering, through industrial automation and IoT, to prognostics research between 2017 and 2021 on IGBTs, Li-ion batteries and electrolytic capacitors from aerospace programmes of NASA's Prognostics Center of Excellence.
 
@@ -32,14 +36,15 @@ In Europe I worked as an R&amp;D engineer at the Research and Innovation Centre 
 **Where I focus**
 
 - **Digital twin platforms:** event-driven, cloud-agnostic architectures that connect sensors, models and decisions in real time.
-- **Physics-informed AI:** neural networks that respect governing equations, from transmission lines to tumour transport.
-- **Human-informed AI:** models that learn from experts and adapt how far they trust them.
+- **Physics AI and physics-informed neural networks (PINNs):** models that respect governing equations, from transmission lines to tumour transport.
+- **Differentiable digital twins and inverse problems:** twins that are differentiable end to end, so hidden parameters such as transport or retention rates can be recovered from measurements.
+- **Human-informed neural networks (HINNs):** models that learn from experts and adapt how far they trust them.
 - **Bio-nano IoT and medical AI:** twins of cells, tissue and devices inside the body.
 - **Optimisation, agentic and edge intelligence:** federated and multi-agent systems that act close to the data.
 
 ## How I build digital twins
 
-<img src="./assets/twin-loop.svg" alt="Sense the asset, model it with physics, data and expert knowledge, optimise, act, and feed the result back into the twin." width="100%" />
+<img src="./assets/twin-loop.svg" alt="How a digital twin works: sense the asset, model it with physics, data and expert knowledge, optimise, act, and feed the result back into the twin." width="100%" />
 
 Every twin I lead follows one loop. Sensors stream the state of the real asset, a model that respects physics and expert knowledge turns that stream into understanding, an optimiser finds the best next move, and the outcome flows back so the twin keeps improving.
 
@@ -51,7 +56,7 @@ The same pattern carries from steel to cells. Only the physics and the sensors c
 
 <br clear="left"/>
 
-## The science underneath
+## The science underneath: Physics AI
 
 My models learn from three sources at once, and are trained to satisfy all three together.
 
@@ -61,7 +66,7 @@ My models learn from three sources at once, and are trained to satisfy all three
 \;+\; \mu\, \underbrace{\mathcal{L}_{\text{expert}}(\theta)}_{\text{human guidance}}
 ```
 
-<img align="left" width="46%" src="./assets/pinn.svg" alt="A physics-informed neural network: inputs x and t flow to u, which is scored against data, physics and expert losses that are minimised together." />
+<img align="left" width="46%" src="./assets/pinn.svg" alt="A physics-informed neural network (PINN) with human-informed learning: inputs x and t flow to u, which is scored against data, physics and expert losses that are minimised together." />
 
 **Data** keeps the twin honest to what the sensors actually measure.
 
@@ -69,7 +74,7 @@ My models learn from three sources at once, and are trained to satisfy all three
 
 **Expertise** brings in clinical or engineering judgement, weighted by how reliable it has proven. This is the idea behind my Human-Informed Neural Networks (HINNs).
 
-The result is a model that generalises beyond its training data and can explain itself in the language of the domain.
+Because the whole model is differentiable, the same training solves both forward problems (predict what the system will do) and inverse problems (infer the hidden parameters that explain what was measured). The result is a model that generalises beyond its training data and can explain itself in the language of the domain.
 
 <br clear="left"/>
 
@@ -93,7 +98,7 @@ These twins rely on the same three-part learning shown above: measured signals, 
 
 ## Recognition
 
-<img src="./assets/impact.svg" alt="80+ peer-reviewed publications, 3,000+ citations, Stanford/Elsevier Top 2% scientists list, IEEE Senior Member." width="100%" />
+<img src="./assets/impact.svg" alt="Research impact of Mohammad (Behdad) Jamshidi: 80+ peer-reviewed publications, 3,000+ citations, Stanford/Elsevier Top 2% scientists list, IEEE Senior Member." width="100%" />
 
 - Named among the **top 2% of scientists** worldwide by Stanford University in 2022, 2023, 2024 and 2025
 - **IEEE Senior Member** since 2023, and Chair of the IEEE Student Branch at UTS since 2023
@@ -179,5 +184,7 @@ Below is a selection of my public code, data and teaching material.
 ## Let's connect
 
 I'm glad to talk about digital twins, physics-informed or human-informed AI, and research or industry collaborations. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/).
+
+<p align="center"><sub>Mohammad (Behdad) Jamshidi · Digital Twin Tech Lead · Digital twins, differentiable digital twins, Physics AI, physics-informed and human-informed neural networks, inverse problems</sub></p>
 
 <img src="./assets/footer.svg" alt="Physics, data and people, in one living model." width="100%" />

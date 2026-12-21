@@ -1,86 +1,183 @@
 <div align="center">
 
-# Hi, I'm Behdad 👋
+<img src="./assets/banner.svg" alt="Behdad Jamshidi, Digital Twin Tech Lead. A physical asset streams sensor data into a 3D physics-informed digital twin, where an optimiser finds the optimum." width="100%" />
 
-### AI Researcher • Digital Twin Architect 
-Digital Twins • Physics-Informed AI • Agentic AI • Edge Intelligence
+<br/>
 
+<a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+<a href="https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ieeexplore.ieee.org/author/37086283173"><img src="https://img.shields.io/badge/IEEE%20Xplore-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore" /></a>
+<a href="https://orcid.org/0000-0002-5312-6497"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+<a href="https://huggingface.co/MBJamshidi"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google%20Scholar-3000%2B%20Citations-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" />
-  </a>
+<br/>
 
-  <a href="https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/">
-    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://ieeexplore.ieee.org/author/37086283173">
-    <img src="https://img.shields.io/badge/IEEE-Author%20Profile-00629B?style=for-the-badge&logo=ieee&logoColor=white" />
-  </a>
-
-  <a href="https://orcid.org/0000-0002-5312-6497">
-    <img src="https://img.shields.io/badge/ORCID-Research%20Identity-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
-  </a>
-
-  <a href="https://huggingface.co/MBJamshidi">
-    <img src="https://img.shields.io/badge/HuggingFace-AI%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  </a>
-
-  <a href="https://me.developers.google.com/u/me">
-    <img src="https://img.shields.io/badge/Google%20Developer-Profile-34A853?style=for-the-badge&logo=google&logoColor=white" />
-  </a>
-</p>
+**I build digital twins that think: live models of real systems that combine physics, data and human expertise, and turn them into better decisions.**
 
 </div>
 
----
+> [!NOTE]
+> **Currently** leading AI and digital twin development at **MetaMax**, and Postdoctoral Research Fellow at the College of Science, Technology, Engineering and Mathematics, **Murdoch University**.
 
-# About
+## About
 
-Researcher and deep-tech builder working at the intersection of:
+<img align="right" width="38%" src="./assets/timeline.svg" alt="Career timeline from electrical and mechatronics engineering to digital twin leadership." />
 
-- Physics-Informed Neural Networks (PINNs)
-- Human-Informed AI Systems
-- Digital Twin Infrastructure
-- Federated & Edge Learning
-- Medical AI and IoBNT
-- Multi-Agent Intelligent Systems
+I am an AI scientist and digital twin technologist, recognised by Stanford University among the top 2% of scientists worldwide and an IEEE Senior Member. My work brings together artificial intelligence, computer vision and signal processing to build twins that stay faithful to the physics of the systems they mirror.
 
-Currently leading AI and Digital Twin development at MetaMax, with research spanning real-time intelligent systems, healthcare AI, and cyber-physical infrastructures.
+I hold a PhD in Engineering and IT from the University of Technology Sydney. My path runs from electrical and mechatronics engineering, through industrial automation and IoT, to prognostics research between 2017 and 2021 on IGBTs, Li-ion batteries and electrolytic capacitors from aerospace programmes of NASA's Prognostics Center of Excellence.
 
----
+In Europe I worked as an R&amp;D engineer at the Research and Innovation Centre for Electrical Engineering (RICE), University of West Bohemia, and as a Senior Technology Engineer at AbCheck. Today I lead digital twin work that reaches from bio-nano systems and medicine to energy infrastructure and smart buildings.
 
-# Research Highlights
+**Where I focus**
 
-- PhD in Applied AI — UTS Sydney
-- Postdoctoral in Multimodal Signal Processing- Murdoch University
-- IEEE Senior Member
-- Recognized in Stanford/Elsevier Top 2% Scientist rankings
-- 80+ peer-reviewed publications
-- 3000+ citations
-- Former collaboration contributor with NASA research initiatives
-- Experience across healthcare AI, industrial AI, IoT, and digital twins
+- **Digital twin platforms:** event-driven, cloud-agnostic architectures that connect sensors, models and decisions in real time.
+- **Physics-informed AI:** neural networks that respect governing equations, from transmission lines to tumour transport.
+- **Human-informed AI:** models that learn from experts and adapt how far they trust them.
+- **Bio-nano IoT and medical AI:** twins of cells, tissue and devices inside the body.
+- **Optimisation, agentic and edge intelligence:** federated and multi-agent systems that act close to the data.
 
----
+## How I build digital twins
 
-# Featured Projects
+<img src="./assets/twin-loop.svg" alt="Sense the asset, model it with physics, data and expert knowledge, optimise, act, and feed the result back into the twin." width="100%" />
 
-| Project | Focus Area | Stack |
+Every twin I lead follows one loop. Sensors stream the state of the real asset, a model that respects physics and expert knowledge turns that stream into understanding, an optimiser finds the best next move, and the outcome flows back so the twin keeps improving.
+
+<img align="left" width="48%" src="./assets/twin-bridge.svg" alt="Bridge twin: sensors on the towers and mid-span stream strain, deflection and fatigue readings into the twin." />
+
+**The loop on a real structure.** Picture a suspension bridge. Strain gauges on the towers and at mid-span stream readings as traffic crosses, and a twin built on beam physics turns them into deflection and fatigue estimates the instruments cannot see directly. When the twin and the sensors start to disagree, that gap is the early warning. The optimiser then weighs inspection, load limits and repair timing, and each decision feeds back into the model.
+
+The same pattern carries from steel to cells. Only the physics and the sensors change.
+
+<br clear="left"/>
+
+## The science underneath
+
+My models learn from three sources at once, and are trained to satisfy all three together.
+
+```math
+\min_{\theta}\; \underbrace{\mathcal{L}_{\text{data}}(\theta)}_{\text{measurements}}
+\;+\; \lambda\, \underbrace{\big\lVert \partial_t u_\theta + \mathcal{N}[u_\theta] \big\rVert^2}_{\text{physics residual}}
+\;+\; \mu\, \underbrace{\mathcal{L}_{\text{expert}}(\theta)}_{\text{human guidance}}
+```
+
+<img align="left" width="46%" src="./assets/pinn.svg" alt="A physics-informed neural network: inputs x and t flow to u, which is scored against data, physics and expert losses that are minimised together." />
+
+**Data** keeps the twin honest to what the sensors actually measure.
+
+**Physics** penalises any prediction that breaks the governing equations, so the model stays credible where data is sparse.
+
+**Expertise** brings in clinical or engineering judgement, weighted by how reliable it has proven. This is the idea behind my Human-Informed Neural Networks (HINNs).
+
+The result is a model that generalises beyond its training data and can explain itself in the language of the domain.
+
+<br clear="left"/>
+
+## Twins for medicine and biology
+
+<img align="right" width="48%" src="./assets/twin-kidney.svg" alt="Kidney twin: sensors on the renal artery and cortex feed filtration rate, blood flow and clearance readings into the twin." />
+
+My recent research builds **physics-informed digital twins for biology and medicine**, from bio-nano sensor networks inside the body to the transport of targeted polymers in breast tumours.
+
+An organ twin such as this kidney couples filtration physics with patient measurements, so clinicians can ask how function changes with blood pressure, drugs or disease before they act. The physics fills the gaps where data is scarce, and human-informed learning lets clinical judgement guide the model without overriding the evidence.
+
+<br clear="right"/>
+
+<img align="left" width="48%" src="./assets/twin-lungs.svg" alt="Lung twin: airway sensors feed tidal volume, airway pressure and gas exchange readings into the twin." />
+
+**Breathing as a dynamic system.** A respiratory twin links pressure, volume and flow through the mechanics of the airways and lung tissue. Ventilator settings and treatment options can be explored on the twin first, and every new breath recorded at the bedside sharpens it.
+
+These twins rely on the same three-part learning shown above: measured signals, the governing physics and expert guidance, trained together.
+
+<br clear="left"/>
+
+## Recognition
+
+<img src="./assets/impact.svg" alt="80+ peer-reviewed publications, 3,000+ citations, Stanford/Elsevier Top 2% scientists list, IEEE Senior Member." width="100%" />
+
+- Named among the **top 2% of scientists** worldwide by Stanford University in 2022, 2023, 2024 and 2025
+- **IEEE Senior Member** since 2023, and Chair of the IEEE Student Branch at UTS since 2023
+- **80+ papers**, including Highly Cited and Hot Papers in Web of Science, with **3,000+ citations**, two book chapters and five granted patents
+- Seven times among the **top 10 most popular papers in IEEE Xplore** during 2020 and 2021
+- Selected for **CSIRO ON Prime** in 2024, building decentralised computing and deep learning frameworks for biotechnology
+- **Best Presenter Award**, IEEE UEMCON 2021 in New York, and **Best Paper Award**, 3rd International Conference on Knowledge Engineering, 2016
+
+<details>
+<summary><b>Peer review and service</b></summary>
+<br/>
+
+Reviewer for *Philosophical Transactions A* of the Royal Society since 2022, and for IEEE Transactions on Industrial Informatics, IEEE Wireless Communications, IEEE Access, IEEE Open Journal of the Computer Society, IEEE Open Journal of Engineering in Medicine and Biology, Applied Soft Computing, Artificial Intelligence Review, Journal of Energy Storage and the International Journal of Computer Vision. Technical committee member for IEEE conferences.
+
+</details>
+
+## Selected publications
+
+<img align="right" width="48%" src="./assets/twin-bacteria.svg" alt="Bacteria twin: microscopy feeds growth, motility and species readings into the twin." />
+
+1. **Quantifying macromolecular transport and retention kinetics of folate-targeted polymers in breast cancer: a physics-informed differentiable digital twin approach.** *ACS Omega*, 2026. [doi:10.1021/acsomega.6c08392](https://doi.org/10.1021/acsomega.6c08392)
+2. **Human-Informed Neural Networks (HINNs): trust-adaptive learning with expert guidance.** *Human-Centric Intelligent Systems*, 2026. [doi:10.1007/s44230-026-00173-2](https://doi.org/10.1007/s44230-026-00173-2)
+3. **A physics-informed neural network framework for lossy telegrapher equations with a formulated multi-physics environmental extension.** *Computation*, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208)
+4. **Physics-informed neural networks for bio-nano digital twins: a multimodel framework with IoBNT integration.** *IEEE Internet of Things Journal*, 2025. [doi:10.1109/JIOT.2025.3621421](https://doi.org/10.1109/JIOT.2025.3621421)
+5. **Revolutionizing biological digital twins: integrating internet of bio-nano things, convolutional neural networks, and federated learning.** *Computers in Biology and Medicine*, 2025. [doi:10.1016/j.compbiomed.2025.109970](https://doi.org/10.1016/j.compbiomed.2025.109970)
+6. **Digital twinning of a magnetic forging holder to enhance productivity for Industry 4.0 and metaverse.** *Processes*, 2023. [doi:10.3390/pr11061703](https://doi.org/10.3390/pr11061703)
+
+<br clear="right"/>
+
+My open microscopy dataset of 2,033 images across 33 bacteria species supports this line of work. The full list is on [Google Scholar](https://scholar.google.com/citations?user=mtFk6hUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-5312-6497).
+
+## Engineering standards
+
+<img src="./assets/standards.svg" alt="Physics-consistent, data-validated, expert-guided, peer-reviewed, edge-ready." width="100%" />
+
+<img align="left" width="48%" src="./assets/twin-ev.svg" alt="Electric vehicle twin: battery and wheel sensors feed state of charge, cell temperature and remaining useful life into the twin." />
+
+**Prognostics you can trust on the road.** My path into twins began with prognostics: between 2017 and 2021 I analysed IGBTs, Li-ion batteries and electrolytic capacitors from aerospace programmes of NASA's Prognostics Center of Excellence, and modelled Li-ion behaviour with adaptive neuro-fuzzy systems.
+
+An electric vehicle twin applies the same ideas while the car is driving. It estimates state of charge, cell temperature and remaining useful life from live signals, runs at the edge inside the vehicle, and stays consistent with battery physics.
+
+<br clear="left"/>
+
+## Open source and datasets
+
+<img align="right" width="48%" src="./assets/twin-building.svg" alt="Smart building twin: sensors feed energy use, occupancy and HVAC load into the twin." />
+
+**Buildings that run themselves.** My open [building agents demo](https://github.com/MBJamshidi/Building-Agents-Demo) shows three working agents that monitor and operate a building, and my [smart-home monitoring dataset](https://github.com/MBJamshidi/HomeMonitoringSystemDataSet) gives researchers real sensor data to start from. Together they sketch a building twin that tracks energy, occupancy and HVAC load, and acts on them.
+
+Below is a selection of my public code, data and teaching material.
+
+<br clear="right"/>
+
+| Project | What it does | Stack |
 |---|---|---|
-| [MetaMaxTwin](https://github.com/MBJamshidi) | Real-time Digital Twin Infrastructure | Python, Cloud, IoT |
-| [Keras-KNN-Multi-Class-Classification](https://github.com/MBJamshidi/Keras-KNN-Multi-Class-Classification) | Hybrid ML Classification | Keras, Scikit-learn |
-| [Python-and-Neural-Networks](https://github.com/MBJamshidi/Python-and-Neural-Networks) | Neural Network Implementations | PyTorch, Python |
-| [Speech Emotion Recognition](https://huggingface.co/MBJamshidi) | Emotion-Aware AI Systems | Transformers, Audio AI |
+| [Human-Informed Neural Networks (HINN)](https://github.com/MBJamshidi/Human-Informed-Neural-Networks-HINN) | Trust-adaptive learning with expert guidance | Python |
+| [PINNs for transmission lines](https://github.com/MBJamshidi/Physics-Informed-Neural-Networks-Transmission-lines) | Thermal dynamics of power cables and transmission lines | Python |
+| [Building agents demo](https://github.com/MBJamshidi/Building-Agents-Demo) | Three working agents that monitor and operate a building | Python |
+| [Speech emotion support](https://github.com/MBJamshidi/speech-emotion-support) | Non-diagnostic screening that pairs the Kessler K10 scale with voice recording for future vocal biomarker work | Python |
+| [ANFIS battery modelling](https://github.com/MBJamshidi/Black-Box-Modeling-Using-Adaptive-Neuro-Fuzzy-Inference-System) | Nonlinear system identification of a Li-ion battery | ANFIS |
+| [PINN basics](https://github.com/MBJamshidi/physics-informed-neural-networks-basics) | A starting point for physics-informed neural networks | Python |
 
----
+**Open datasets:** [Bacteria microscopy, 2,033 images across 33 species](https://github.com/MBJamshidi/Bacteria-2033Images-33Types-dataset) · [Smart-home monitoring sensor data](https://github.com/MBJamshidi/HomeMonitoringSystemDataSet)
 
-# Technical Areas
+**Teaching:** a [Python basics series](https://github.com/MBJamshidi?tab=repositories&q=PythonBasics) of short Jupyter notebooks on data handling with pandas and NumPy.
 
-```text
-AI/ML                ████████████████████
-Digital Twins        ████████████████████
-Physics-Informed AI  ██████████████████
-Federated Learning   ████████████████
-Computer Vision      ███████████████
-IoT / Edge AI        ███████████████
+## Tools I work with
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" alt="MATLAB" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+## Let's connect
+
+I'm glad to talk about digital twins, physics-informed or human-informed AI, and research or industry collaborations. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/mohammad-behdad-jamshidi-a0b45a71/).
+
+<img src="./assets/footer.svg" alt="Physics, data and people, in one living model." width="100%" />

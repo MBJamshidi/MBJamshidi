@@ -93,10 +93,9 @@ Because the whole model is differentiable, the same training solves both forward
 
 My open [speech emotion support](https://github.com/MBJamshidi/speech-emotion-support) tool pairs the Kessler K10 distress scale with voice recording for future vocal biomarker work. Twins like this support screening and earlier conversations about wellbeing. They do not diagnose.
 
-> **Paper and code behind this twin**
+> **Paper on speech emotion recognition**
 >
 > - *An octonion-based nonlinear echo state network for speech emotion recognition in Metaverse.* *Neural Networks* 163, 108–121, 2023. [doi:10.1016/j.neunet.2023.03.026](https://doi.org/10.1016/j.neunet.2023.03.026)
-> - Code: [Human-Informed Neural Networks (HINN)](https://github.com/MBJamshidi/Human-Informed-Neural-Networks-HINN), the human-informed learning that lets a clinician's judgement guide the twin.
 
 <br clear="right"/>
 

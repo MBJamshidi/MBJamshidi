@@ -156,11 +156,8 @@ Reviewer for *Philosophical Transactions A* of the Royal Society since 2022, and
 
 <img align="right" width="48%" src="./assets/twin-bacteria.svg" alt="Bacteria twin: microscopy feeds growth, motility and species readings into the twin." />
 
-1. **Quantifying macromolecular transport and retention kinetics of folate-targeted polymers in breast cancer: a physics-informed differentiable digital twin approach.** *ACS Omega*, 2026. [doi:10.1021/acsomega.6c08392](https://doi.org/10.1021/acsomega.6c08392)
-2. **Human-Informed Neural Networks (HINNs): trust-adaptive learning with expert guidance.** *Human-Centric Intelligent Systems*, 2026. [doi:10.1007/s44230-026-00173-2](https://doi.org/10.1007/s44230-026-00173-2)
-3. **A physics-informed neural network framework for lossy telegrapher equations with a formulated multi-physics environmental extension.** *Computation*, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208)
-4. **Physics-informed neural networks for bio-nano digital twins: a multimodel framework with IoBNT integration.** *IEEE Internet of Things Journal*, 2025. [doi:10.1109/JIOT.2025.3621421](https://doi.org/10.1109/JIOT.2025.3621421)
-5. **Revolutionizing biological digital twins: integrating internet of bio-nano things, convolutional neural networks, and federated learning.** *Computers in Biology and Medicine*, 2025. [doi:10.1016/j.compbiomed.2025.109970](https://doi.org/10.1016/j.compbiomed.2025.109970)
+1. **Human-Informed Neural Networks (HINNs): trust-adaptive learning with expert guidance.** *Human-Centric Intelligent Systems*, 2026. [doi:10.1007/s44230-026-00173-2](https://doi.org/10.1007/s44230-026-00173-2)
+2. **A physics-informed neural network framework for lossy telegrapher equations with a formulated multi-physics environmental extension.** *Computation*, 2026. [doi:10.3390/computation14090208](https://doi.org/10.3390/computation14090208)
 
 <br clear="right"/>
 

@@ -87,7 +87,7 @@ Because the whole model is differentiable, the same training solves both forward
 
 <br clear="left"/>
 
-<img align="right" width="48%" src="./assets/twin-psyche.svg" alt="Psychological digital twin: voice, heart rhythm and self-report feed mood, arousal and stress readings into a human-informed twin of mental state." />
+<p align="center"><img width="96%" src="./assets/twin-psyche.jpg" alt="Psychological digital twin concept: non-invasive EEG, heart rhythm, voice and self-report inform a separate human-guided computational model of mood, arousal and stress. Screening support, not diagnosis." /></p>
 
 **When the system is a person.** A psychological digital twin follows mood, arousal and stress over time from voice, heart rhythm and self-report, and treats a clinician's judgement as one more trusted signal, which is exactly what human-informed neural networks are built for.
 

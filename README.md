@@ -116,7 +116,7 @@ An organ twin such as this kidney couples filtration physics with patient measur
 
 <br clear="left"/>
 
-<p align="center"><img width="75%" src="./assets/twin-brain.png" alt="Conceptual brain digital twin: a folded anatomical brain with a thin cortical electrode grid beside a separate translucent cyan brain mesh." /></p>
+<p align="center"><img width="75%" src="./assets/twin-brain.png" alt="Conceptual brain digital twin: a folded anatomical brain with a thin cortical electrode grid and flat ribbon connector beside a separate translucent blue brain mesh." /></p>
 
 **A brain digital twin concept.** Cortical electrode signals could inform a computational model of hidden neural activity. This is a research illustration, not a validated diagnostic or treatment device. [Explore the brain twin concept](https://mbjamshidi.github.io/twins/brain/).
 
